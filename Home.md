@@ -14,6 +14,7 @@
 
 ### Crypto Economics Primer
 * [Cryptoeconomics Book](https://cryptoeconomics.study)
+* [Awesome Cryptoeconomics](https://github.com/dtekeshe/awesome-cryptoeconomics)
 
 ### Blockspaces
 * [Blockspaces](https://blockspaces.io)
