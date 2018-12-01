@@ -9,3 +9,6 @@ https://cryptoeconomics.study/
 
 ### Intro to Crypto Economics
 https://www.facebook.com/events/297330304211018/
+
+### Blockspaces
+https://blockspaces.io/membership/
