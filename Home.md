@@ -6,6 +6,7 @@
 ## People
 ### Vitalik Buterin
 ### Vlan Zamfir
+[A Visualization For The Future of Blockchain Consensus](https://medium.com/rchain-cooperative/a-visualization-for-the-future-of-blockchain-consensus-b6710b2f50d6)
 ### Zack - zero knowledge token
 ### https://devpost.com/software/zknifty
 
