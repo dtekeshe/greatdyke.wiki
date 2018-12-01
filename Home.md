@@ -12,3 +12,4 @@ https://www.facebook.com/events/297330304211018/
 
 ### Blockspaces
 https://blockspaces.io/membership/
+https://blockspaces.io/about/
