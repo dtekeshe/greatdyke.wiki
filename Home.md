@@ -1,7 +1,7 @@
-# Ethereum
-## Ethereum Foundation
-### Stiftung Ethereum
-### Zug, Switzerland
+# Ethereum 
+* Ethereum Foundation
+* Stiftung Ethereum
+* Zug, Switzerland
 
 ## People
 ### Vitalik Buterin
