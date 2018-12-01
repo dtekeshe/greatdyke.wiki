@@ -1,4 +1,8 @@
 # Ethereum
+## Ethereum Foundation
+### Stiftung Ethereum
+### Zug, Switzerland
+
 ## People
 ### Vitalik Buterin
 ### Vlan Zamfir
@@ -13,3 +17,5 @@ https://www.facebook.com/events/297330304211018/
 ### Blockspaces
 https://blockspaces.io/membership/
 https://blockspaces.io/about/
+
+
