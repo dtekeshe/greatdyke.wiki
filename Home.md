@@ -7,6 +7,7 @@
 ### Vitalik Buterin
 ### Vlan Zamfir
 [A Visualization For The Future of Blockchain Consensus](https://medium.com/rchain-cooperative/a-visualization-for-the-future-of-blockchain-consensus-b6710b2f50d6)
+[Political Capital + Casper](https://rchain.atlassian.net/wiki/spaces/CORE/pages/92536846/Political+Capital+Casper)
 ### Zack - zero knowledge token
 ### https://devpost.com/software/zknifty
 
