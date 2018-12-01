@@ -6,3 +6,6 @@
 ### https://devpost.com/software/zknifty
 
 https://cryptoeconomics.study/
+
+### Intro to Crypto Economics
+https://www.facebook.com/events/297330304211018/
