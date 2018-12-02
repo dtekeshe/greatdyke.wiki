@@ -22,3 +22,4 @@
 
 ### PowerLedger
 * [p2p-renewable-energy-trading-platform](https://medium.com/power-ledger/power-ledger-deploys-p2p-renewable-energy-trading-platform-in-largest-u-s-925d058f036b)
+* [powerledger.io](https://www.powerledger.io/)
