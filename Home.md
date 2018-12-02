@@ -23,3 +23,6 @@
 ### PowerLedger
 * [p2p-renewable-energy-trading-platform](https://medium.com/power-ledger/power-ledger-deploys-p2p-renewable-energy-trading-platform-in-largest-u-s-925d058f036b)
 * [powerledger.io](https://www.powerledger.io/)
+
+### Solar Power
+* [r12-billion-south-african-solar-farm](https://businesstech.co.za/news/energy/287942/massive-r12-billion-south-african-solar-farm-ready-to-launch-in-2019/)
