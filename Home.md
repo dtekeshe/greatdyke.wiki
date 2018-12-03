@@ -29,3 +29,6 @@
 
 ## EtherumDev
 * [EthereumDev Shutsdown](https://cryptobriefing.com/etcdev-ethereum-classic/)
+
+## EthereumDevCon
+*[Minutes](https://docs.google.com/document/d/1IB3oKuH5mryyhmVHE9r3aR6bK2pJCoJgAtiCYTEieh4/edit)
