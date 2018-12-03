@@ -26,3 +26,6 @@
 
 ### Solar Power
 * [r12-billion-south-african-solar-farm](https://businesstech.co.za/news/energy/287942/massive-r12-billion-south-african-solar-farm-ready-to-launch-in-2019/)
+
+## EtherumDev
+* [EthereumDev Shutsdown](https://cryptobriefing.com/etcdev-ethereum-classic/)
