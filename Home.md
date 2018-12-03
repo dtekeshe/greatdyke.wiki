@@ -32,3 +32,6 @@
 
 ## EthereumDevCon
 *[Minutes](https://docs.google.com/document/d/1IB3oKuH5mryyhmVHE9r3aR6bK2pJCoJgAtiCYTEieh4/edit)
+
+## Ethereum 1x Release
+* [developers-rally-around-ethereum-1x-a-new-roadmap-for-faster-scaling](https://www.coindesk.com/developers-rally-around-ethereum-1x-a-new-roadmap-for-faster-scaling)
