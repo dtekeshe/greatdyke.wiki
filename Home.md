@@ -18,6 +18,12 @@
 ### Zack - zero knowledge token
 * [zkNifty](https://devpost.com/software/zknifty)
 
+### Currency Reform 
+
+*[bitcoin-quantitative-tightening](https://cryptobriefing.com/bitcoin-quantitative-tightening/)
+
+*[dash-surges-rollout-latin-america](https://cryptobriefing.com/dash-surges-rollout-latin-america/)
+
 ### Crypto Economics Primer
 * [Cryptoeconomics Book](https://cryptoeconomics.study)
 * [Awesome Cryptoeconomics](https://github.com/dtekeshe/awesome-cryptoeconomics)
