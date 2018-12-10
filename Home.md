@@ -12,6 +12,7 @@
 ### Vinay Gupta
 *[vinay gupta wants to tokenize theworld](https://breakermag.com/vinay-gupta-thinks-tokenizing-the-world-is-the-best-way-to-save-it/)
 *[mattereum-summary_white_paper](https://www.mattereum.com/upload/iblock/784/mattereum-summary_white_paper.pdf)
+*[announcing-the-mattereum-summary-white-paper](https://medium.com/humanizing-the-singularity/announcing-the-mattereum-summary-white-paper-36cb2a817a3a)
 ### Zack - zero knowledge token
 * [zkNifty](https://devpost.com/software/zknifty)
 
