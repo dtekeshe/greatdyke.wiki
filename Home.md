@@ -53,3 +53,5 @@
 *[Ethereum-Tendermint](https://www.reddit.com/r/ethereum/comments/6008t8/whats_wrong_with_tendermint/)
 
 *[whats_wrong_with_tendermint](https://www.reddit.com/r/ethereum/comments/6008t8/whats_wrong_with_tendermint/)
+
+*[why-they-choose-cosmos-over-ethereum](https://medium.com/forbole/why-we-choose-cosmos-over-ethereum-3b39a17a6b58)
