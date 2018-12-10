@@ -11,6 +11,7 @@
 * [Political Capital + Casper](https://rchain.atlassian.net/wiki/spaces/CORE/pages/92536846/Political+Capital+Casper)
 ### Vinay Gupta
 *[vinay gupta wants to tokenize theworld](https://breakermag.com/vinay-gupta-thinks-tokenizing-the-world-is-the-best-way-to-save-it/)
+*[mattereum-summary_white_paper](https://www.mattereum.com/upload/iblock/784/mattereum-summary_white_paper.pdf)
 ### Zack - zero knowledge token
 * [zkNifty](https://devpost.com/software/zknifty)
 
