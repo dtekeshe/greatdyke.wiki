@@ -69,3 +69,7 @@
 *[DAO](https://www.ethereum.org/dao)
 
 *[what-is-a-dao](https://blockonomi.com/what-is-a-dao/)
+
+# Year 2020 Projects
+## Currency Reforms
+*[DASH](https://www.dash.org/)
