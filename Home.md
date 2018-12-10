@@ -51,6 +51,10 @@
 ## Ethereum News
 *[bitcoin-ethereum-fundamentals-outperforming-price](https://coingape.com/bitcoin-ethereum-fundamentals-outperforming-price/?utm_source=notification&utm_medium=push-notification)
 
+## Diamond Trading
+### How To Attract International Buyers
+*[blockchain-track-public-spending-africa](https://www.devfinance.net/blockchain-track-public-spending-africa/)
+
 ### Tender
 *[Fair and Transparent Blockchain based Tendering Framework - Open Governance](https://arxiv.org/pdf/1805.05844.pdf)
 
