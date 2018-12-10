@@ -65,4 +65,7 @@
 *[tendermint](https://github.com/tendermint/tendermint)
 
 ## Decentralized Autonomous Organisation
+
 *[DAO](https://www.ethereum.org/dao)
+
+*[what-is-a-dao](https://blockonomi.com/what-is-a-dao/)
