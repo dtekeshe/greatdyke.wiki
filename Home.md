@@ -38,3 +38,6 @@
 
 ## Ethereum 1x Release
 * [developers-rally-around-ethereum-1x-a-new-roadmap-for-faster-scaling](https://www.coindesk.com/developers-rally-around-ethereum-1x-a-new-roadmap-for-faster-scaling)
+
+## Ethereum News
+*[bitcoin-ethereum-fundamentals-outperforming-price](https://coingape.com/bitcoin-ethereum-fundamentals-outperforming-price/?utm_source=notification&utm_medium=push-notification)
