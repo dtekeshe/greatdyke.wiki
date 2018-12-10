@@ -57,3 +57,6 @@
 *[why-they-choose-cosmos-over-ethereum](https://medium.com/forbole/why-we-choose-cosmos-over-ethereum-3b39a17a6b58)
 
 *[tendermint](https://github.com/tendermint/tendermint)
+
+## Decentralized Autonomous Organisation
+*[DAO](https://www.ethereum.org/dao)
