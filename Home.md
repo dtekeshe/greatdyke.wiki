@@ -47,3 +47,4 @@
 
 ### Tender
 *[casper-vs-tendermint](https://blog.cosmos.network/consensus-compare-casper-vs-tendermint-6df154ad56ae)
+*[Ethereum-Tendermint](https://www.reddit.com/r/ethereum/comments/6008t8/whats_wrong_with_tendermint/)
