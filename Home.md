@@ -47,5 +47,7 @@
 
 ### Tender
 *[Fair and Transparent Blockchain based Tendering Framework - Open Governance](https://arxiv.org/pdf/1805.05844.pdf)
+
 *[casper-vs-tendermint](https://blog.cosmos.network/consensus-compare-casper-vs-tendermint-6df154ad56ae)
+
 *[Ethereum-Tendermint](https://www.reddit.com/r/ethereum/comments/6008t8/whats_wrong_with_tendermint/)
