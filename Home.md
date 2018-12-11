@@ -6,6 +6,7 @@
 # Proposal
 ## Source Material
 *[KfW TruBudget Intro](https://www.kfw.de/KfW-Group/Newsroom/Latest-News/Pressemitteilungen-Details_426112.html)
+*[federal-budget-101](https://www.nationalpriorities.org/budget-basics/federal-budget-101/federal-budget-process/)
 
 ## People
 ### Vitalik Buterin
