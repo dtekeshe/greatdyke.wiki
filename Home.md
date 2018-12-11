@@ -155,6 +155,7 @@ https://digix.global/app/#/marketplace
 * [ethereum-constantinople-hard-fork-2](https://cryptonomist.ch/en/2018/12/11/ethereum-constantinople-hard-fork-2/)
 * [binance-meetup-milan](https://cryptonomist.ch/en/2018/12/11/binance-meetup-milan/)
 * [golem-project-graphene-demo](https://cryptonomist.ch/en/2018/12/11/golem-project-graphene-demo/)
+* [charles-hoskinson-sec-eos](https://cryptobriefing.com/charles-hoskinson-sec-eos/)
 
 ## Venezuela 
 * [venezuela-bitcoin-trading-localbitcoins](https://cryptonomist.ch/en/2018/12/11/venezuela-bitcoin-trading-localbitcoins/)
