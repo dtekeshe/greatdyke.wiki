@@ -15,6 +15,9 @@
 *[Tender](https://arxiv.org/pdf/1805.05844.pdf)
 
 *[TruBudget Whitepaper](https://www.kfw-entwicklungsbank.de/PDF/Entwicklungsfinanzierung/Themen-NEU/Digitalisierung/2018_TruBudget.pdf)
+
+*[IMF - Public Finance Management](https://www.imf.org/external/pubs/ft/expend/index.htm)
+
 ## People
 ### Vitalik Buterin
 * [Introduction to Cryptoeconomics](https://youtu.be/pKqdjaH1dRo)
