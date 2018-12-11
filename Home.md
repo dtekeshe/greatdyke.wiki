@@ -104,3 +104,53 @@
 # Year 2020 Projects
 ## Currency Reforms
 *[DASH](https://www.dash.org/)
+
+
+* [VOTING APP](https://bitshares.org/)
+
+*[KEY ARTICLE - What Is A Decentralized Autonomous Organization](https://www.investinblockchain.com/decentralized-autonomous-organization-dao/)
+* [brazilian-and-german-development-banks-agree-blockchain-partnership](https://www.zdnet.com/article/brazilian-and-german-development-banks-agree-blockchain-partnership/)
+*[blockchain-boosts-effectiveness-of-development-cooperation](https://www.ots.at/presseaussendung/OTE_20170720_OTE0002/blockchain-boosts-effectiveness-of-development-cooperation)
+DIGITAL CURRENCY BACKED BY VITALIK
+https://digix.global/
+
+# Proof-Of-Asset Protocol
+*[from-proof-of-work-to-proof-of-asset](https://blog.bankex.org/from-proof-of-work-to-proof-of-asset-93bbaa1e98e5)
+
+*[BANKEX - Proof-Of-Asset Protocol](https://github.com/BankEx?&from=blog)
+
+*[the-proof-of-asset-protocol-poa-and-its-implications](https://medium.com/@Digix/the-proof-of-asset-protocol-poa-and-its-implications-fff9ba34b2ee)
+
+*[proof-of-assets specification](https://github.com/olalonde/proof-of-assets)
+
+Example Website
+https://digix.global/app/#/marketplace
+
+https://digix.global/app/#/marketplace
+
+*[golden-days-are-here](https://medium.com/@Digix/golden-days-are-here-5cd675cfa4dc)
+
+*[Gold vs USD](https://www.tradingview.com/symbols/XAUUSD/)
+
+# BUDGET
+## http://www.trubudget.net/
+
+*[KfW trubudget](http://www.trubudget.net/)
+
+*[Trading Ideas](https://www.tradingview.com/ideas/)
+*[IDEAS - MacroEconomics](https://www.tradingview.com/ideas/macroeconomics/)
+
+*[KfW TruBudget Showcase](https://www.bafin.de/SharedDocs/Downloads/DE/Veranstaltung/dl_180410_BaFinTech_2018_Showcase.html)
+
+*[Controlling Public Expenditure - The Theory of Expenditure Limitation](https://www.oecd.org/gov/budgeting/43505568.pdf)
+
+*[Government_spending Wiki](https://en.wikipedia.org/wiki/Government_spending)
+
+*[Guides for Public Expenditure Management](https://www.imf.org/external/pubs/ft/expend/index.htm)
+*[IMF - Budget Execution](https://www.imf.org/external/pubs/ft/expend/guide4.htm)
+
+*[DIGIX DAO](https://www.investinblockchain.com/decentralized-autonomous-organization-dao/)
+
+## News
+* [ethereum-constantinople-hard-fork-2](https://cryptonomist.ch/en/2018/12/11/ethereum-constantinople-hard-fork-2/)
+* [binance-meetup-milan](https://cryptonomist.ch/en/2018/12/11/binance-meetup-milan/)
