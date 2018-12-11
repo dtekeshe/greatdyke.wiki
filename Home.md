@@ -53,7 +53,15 @@
 
 ## Diamond Trading
 ### How To Attract International Buyers
+### KfW TruBudget
+
 *[blockchain-track-public-spending-africa](https://www.devfinance.net/blockchain-track-public-spending-africa/)
+
+*[blockchain-boosts-effectiveness-of-development-cooperation (https://www.ots.at/presseaussendung/OTE_20170720_OTE0002/blockchain-boosts-effectiveness-of-development-cooperation)
+
+*[kfw](https://www.linkedin.com/company/kfw/)
+
+*[KfW TruBudget News Item](https://www.kfw.de/KfW-Group/Newsroom/Latest-News/Pressemitteilungen-Details_426112.html)
 
 ### Tender
 *[Fair and Transparent Blockchain based Tendering Framework - Open Governance](https://arxiv.org/pdf/1805.05844.pdf)
