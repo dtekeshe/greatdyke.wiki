@@ -154,3 +154,6 @@ https://digix.global/app/#/marketplace
 ## News
 * [ethereum-constantinople-hard-fork-2](https://cryptonomist.ch/en/2018/12/11/ethereum-constantinople-hard-fork-2/)
 * [binance-meetup-milan](https://cryptonomist.ch/en/2018/12/11/binance-meetup-milan/)
+
+## Venezuela 
+* [venezuela-bitcoin-trading-localbitcoins](https://cryptonomist.ch/en/2018/12/11/venezuela-bitcoin-trading-localbitcoins/)
