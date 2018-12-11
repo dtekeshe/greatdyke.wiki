@@ -3,6 +3,10 @@
 * Stiftung Ethereum
 * Zug, Switzerland
 
+# Proposal
+## Source Material
+*[KfW TruBudget Intro](https://www.kfw.de/KfW-Group/Newsroom/Latest-News/Pressemitteilungen-Details_426112.html)
+
 ## People
 ### Vitalik Buterin
 * [Introduction to Cryptoeconomics](https://youtu.be/pKqdjaH1dRo)
