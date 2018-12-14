@@ -38,6 +38,9 @@
 ### Zack - zero knowledge token
 * [zkNifty](https://devpost.com/software/zknifty)
 
+## Contract Testing
+*[pact](https://docs.pact.io/)
+
 ### Currency Reform 
 
 *[bitcoin-quantitative-tightening](https://cryptobriefing.com/bitcoin-quantitative-tightening/)
