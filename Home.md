@@ -20,6 +20,9 @@
 
 *[best-practices-budget-transparency](http://www.oecd.org/gov/budgeting/best-practices-budget-transparency.htm)
 
+## Venture Capital
+* [binance-incubator-venture-capitalists-fade-away](https://coingape.com/binance-incubator-venture-capitalists-fade-away/?utm_source=notification&utm_medium=push-notification)
+
 ## People
 ### Vitalik Buterin
 * [Introduction to Cryptoeconomics](https://youtu.be/pKqdjaH1dRo)
