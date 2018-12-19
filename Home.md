@@ -165,6 +165,7 @@ https://digix.global/app/#/marketplace
 * [binance-meetup-milan](https://cryptonomist.ch/en/2018/12/11/binance-meetup-milan/)
 * [golem-project-graphene-demo](https://cryptonomist.ch/en/2018/12/11/golem-project-graphene-demo/)
 * [charles-hoskinson-sec-eos](https://cryptobriefing.com/charles-hoskinson-sec-eos/)
+* [ripples-brad-garlinghouse-agrees-america-new-financial-system-blockchain](https://coingape.com/ripples-brad-garlinghouse-agrees-america-new-financial-system-blockchain/?utm_source=notification&utm_medium=push-notification)
 
 ## Venezuela 
 * [venezuela-bitcoin-trading-localbitcoins](https://cryptonomist.ch/en/2018/12/11/venezuela-bitcoin-trading-localbitcoins/)
