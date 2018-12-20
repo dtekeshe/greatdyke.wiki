@@ -167,6 +167,8 @@ https://digix.global/app/#/marketplace
 * [charles-hoskinson-sec-eos](https://cryptobriefing.com/charles-hoskinson-sec-eos/)
 * [ripples-brad-garlinghouse-agrees-america-new-financial-system-blockchain](https://coingape.com/ripples-brad-garlinghouse-agrees-america-new-financial-system-blockchain/?utm_source=notification&utm_medium=push-notification)
 * [worlds-first-regulated-blockchain-real-estate-crowdsale](https://www.ccn.com/worlds-first-regulated-blockchain-real-estate-crowdsale-platform-launched-in-switzerland/)
+* [blockchain-technology-and-the-quest-to-transform-the-travel-industry](https://www.ccn.com/blockchain-technology-and-the-quest-to-transform-the-travel-industry/)
+
 ## Venezuela 
 * [venezuela-bitcoin-trading-localbitcoins](https://cryptonomist.ch/en/2018/12/11/venezuela-bitcoin-trading-localbitcoins/)
 * [dash-venezuela-adoption-krip-phones](https://www.ccn.com/dash-venezuela-adoption-krip-phones/)
