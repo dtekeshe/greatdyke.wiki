@@ -169,3 +169,4 @@ https://digix.global/app/#/marketplace
 
 ## Venezuela 
 * [venezuela-bitcoin-trading-localbitcoins](https://cryptonomist.ch/en/2018/12/11/venezuela-bitcoin-trading-localbitcoins/)
+* [dash-venezuela-adoption-krip-phones](https://www.ccn.com/dash-venezuela-adoption-krip-phones/)
